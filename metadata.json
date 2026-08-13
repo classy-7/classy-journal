@@ -1,0 +1,6 @@
+{
+  "name": "Classy Journal - Editorial & Design Publication",
+  "description": "An elegant, high-craft digital editorial journal featuring long-form articles, markdown reading experience, category filters, interactive bookmarking, reader discussion comments, and an admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
